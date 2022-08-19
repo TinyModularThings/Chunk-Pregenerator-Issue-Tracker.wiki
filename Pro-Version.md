@@ -3,6 +3,7 @@ Chunk Pregenerator has some features that can be accessed when you support the m
 Here you can unlock the Pro features: [Link](https://www.patreon.com/Speiger)    
 
 Now to the list of Features that you unlock:    
+
 **Seed Previewer**:    
 The Seed Previewer allows you to view the map as it is being generated.    
 Making it trivial to find the Ideal seed for your playthrough.    
