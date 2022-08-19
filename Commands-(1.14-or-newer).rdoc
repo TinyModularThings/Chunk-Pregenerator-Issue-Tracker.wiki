@@ -171,14 +171,23 @@
     Description: Shows all Deletion Task in the Task Storage.
 
 - /pregen utils dimensin info
-    Description: Describes what Dimension Unloading does. (1.16 Exclusive)
+    Description: Describes what Dimension Unloading does. (1.16 or newer)
 
-- /pregen utils dimension enable (1.16 Exclusive)
+- /pregen utils dimension enable (1.16 or newer)
     Description: Enables a Disabled Dimension
     Parameters[Type]:
       dim[ResourceLocation]: The Dimension that should be enabled.
 
-- /pregen utils dimension disable (1.16 Exclusive)
+- /pregen utils dimension disable (1.16 or newer)
     Description: Disables a Dimension, disabling means for the game it is that the dimension no longer exists at all. (Until enable command used)
     Parameters[Type]:
       dim[ResourceLocation]: The Dimension that should be disabled.
+
+- /pregen utils gc
+    Description: Forces a Memory Cleanup on the Server. This will freeze the game for a short time.
+
+- /pregen utils profiler enable
+    Description: Enables the Profiler in the Background
+
+- /pregen utils profiler disables
+    Description: Disables the Profiler in the Background
