@@ -11,3 +11,4 @@
 ### 1.14 or newer
 [Known Issues](https://github.com/TinyModularThings/Chunk-Pregenerator-Issue-Tracker/issues/2)     
 [Commands + Examples](https://github.com/TinyModularThings/Chunk-Pregenerator-Issue-Tracker/wiki/Commands-(1.14-or-newer))    
+[Ingame Gui Documentation](https://github.com/TinyModularThings/Chunk-Pregenerator-Issue-Tracker/wiki/Ingame-User-Interface-1.14-or-newer)      
