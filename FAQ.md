@@ -1,3 +1,10 @@
+This is the FAQ or Frequently asked questions.    
+It is basically a self help section
+    
+
+- **Question**: Forge or Fabric?    
+     **Answer**: This mod uses the Forge API, there is no Fabric Release done or planned at this moment, this might change later down the line if the Default API supports what I need.
+
 - **Question**: How to start a simple pregeneration?    
      **Answer 1.12 or older**: /pregen gen startradius square 0 0 100 (Or look into command information)    
      **Answer 1.16 or newer**: /pregen start gen radius Name SQUARE 0 0 100 (Or look into command information)    
@@ -15,9 +22,6 @@ It simpliy checks on task generation what has been already generated and removes
 
 - **Question**: Why is TimePerTick no longer there?    
      **Answer**: In 1.14.4 or newer WorldGeneration no longer shares CPU time with the ServerThread, WorldGen has its own thread and runs next to the game. So they get the full time they need. So Timepertick is at that point useless since they get the max time already. If you want to improve worldgeneration speed: Aggressive Pregeneration for better Better Terrain Generation and ThreadRule for MultiWorldGeneration might be your best option. Note: Aggressive Pregeneration can backfire if terrain generation is already slow enough, it only works if it is to fast.    
-
-- **Question**: Forge or Fabric?    
-     **Answer**: This mod uses the Forge API, there is no Fabric Release done or planned at this moment, this might change later down the line if the Default API supports what I need.
 
 - **Question**: Optifine?    
      **Answer**: No offical Support. Should run but no bug fixing support.
