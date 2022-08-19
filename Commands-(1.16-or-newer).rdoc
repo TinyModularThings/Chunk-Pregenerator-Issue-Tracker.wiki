@@ -1,0 +1,184 @@
+*1: All Radius Values are in Chunks. Not Blocks. There is right now no way to convert them to Blocks either.     
+*2: -Literal means that the name of the Argument has to be used, while otherwise a suggested value should be used.     
+*3: Coordinates are numbers and can be modified with Modifiers:     
+    - "~" Relative: offsets the coordinate relative to the Senders Location. (Before the Number, "~100")     
+    - "^" Spawn: offsets the coordinate relative to the Spawn Location. (Before the Number, "^250")     
+    - "b" Blocks: Converts the Inserted Number into Block Coordinates instead of ChunkCoordinates. (After the Number, "150b")     
+*4: Pregeneration Generation Types have different effects     
+    - TERRAIN_ONLY: Generates only the Terrain and does not finish chunk-generation. (Fog Of War Effect)     
+    - FAST_CHECK_GEN: NORMAL_GEN but with a much faster Algorithm to check if a Chunk was already generated. Hundreds of Times faster but only 90% accurate.     
+    - NORMAL_GEN: Generates Chunks like a player would. - POST_GEN: Makes sure all Chunks are fully generated but does not generate new Chunks.     
+    - BLOCK_POST: TERRAIN_ONLY but it finalizes the chunks. Meaning you only get the Terrain and that's it. Undetectable     
+    - RETROGEN: Generates only Selected features in already generated chunks.     
+
+*5: For optimal suggestions and autocompletion mc needs the mod installed on the client too. Nothing I can do about it without reducing autocomplete documentation.     
+
+*6: If advanced command Arguments are disabled in the config (server by default) then certain arguments are changing how they work. 2 to be specific (at least in a major way).
+      - First argument that changes is: SQUARE/CIRCLE turns into true/false (true=>SQUARE).     
+      - Second argument that changes is: The "Center" argument that turns from 2 variables into 3. XZ to XYZ while Y isn't used I can not get rid of it without registering a custom command argument, making the client requirement.     
+      - Last thing that changes: *3 is no longer valid while advanced command arguments are a thing.     
+
+- /pregen clear     
+    Description: Clears all Tasks from the Task Storage (including running Tasks)     
+    Parameters[Type]:     
+      <Optional>TaskName[String]: Specific Task that should be cleared instead of all Tasks
+
+- /pregen continue     
+    Description: Continues all possible Tasks from the Task Storage     
+    Parameters[Type]:     
+        <Optional>TaskName[String]: Specific Task that should be continued instead of all Tasks.
+
+- /pregen info autolisten
+    Description: Displays If the user is Automatically listen to Tasks.
+    Parameters[Type]:
+      <Optional>enable[Literal]: Set the User to Automatically listen to started Tasks
+      <Optional>disable[Literal]: Set the User to Ignore started Tasks.
+      <Optional>reset[Literal]: Set the User to Only Automatically listen to the user itself started. (Default State)
+
+- /pregen info listen
+    Description: Lets the user listen to active Tasks (if running)
+
+- /pregen info unlisten
+    Description: Lets the user un-listen from active Tasks (if running)
+
+- /pregen pause
+    Description: Pauses all Running Tasks.
+    Parameters[Type]:
+      <Optional>TaskName[String]: Specific Task that should be paused instead of all Tasks.
+
+- /pregen resume:
+    Description: Resumes all Paused Tasks
+    Parameters[Type]:
+      <Optional>TaskName[String]: Specific Task that should be resumed instead of all Tasks
+
+- /pregen retrogen add
+    Description: Adds a WorldFeature to the Retro-generator.
+    Parameters[Type]:
+      id[ResourceLocation]: The WorldFeature that should be Retro-generated.
+
+- /pregen retrogen remove
+    Description: Removes a WorldFeature from the Retro-generator
+    Parameters[Type]:
+      id[ResourceLocation]: The WorldFeature that should removed from the Retro-generator.
+
+- /pregen retrogen show
+    Description: Shows all Active Retro-generators
+
+- /pregen start benchmark start
+    Description: Starts a small Benchmark task.
+    Parameters[Type]:
+      <Optional>TaskSize[Enum]: Defines the TaskSize of the Benchmark (Default: SMALL_TASK, Values: SMALL_TASK, LARGE_TASK)
+      <Optional>Analytics[Boolean]: If the Results should be sended to the Analytics Server. (Default: false)
+    Examples:
+      /pregen start benchmark start (Starts a basic Benchmark task)
+      /pregen start benchmark start LARGE_TASK (Starts a Large Benchmark)
+      /pregen start benchmark start SMALL_TASK true (Starts a Small Benchmark Task and sends the result to the analytics server)
+
+- /pregen start benchmark info
+    Description: Explains what a benchmark is and what Data is send to the Analytics Server if requested.
+
+- /pregen start benchmark submit-cache
+    Description: Sends all Previously done Benchmarks to the Analytics Server
+
+- /pregen start delete radius
+    Description: Starts a Chunk Deleter that will delete all Unloaded chunks.
+    Parameters[Type]:
+      Task Name[String]: The unique name of the Task.
+      Shape[Enum]: The Shape of the Deletion. (Values: SQUARE, CIRCLE)
+      Center[Coordinate]: x & z Coordinate of the Center in the Deletion. (Read *3)
+      Radius[Number]: The Radius of how large the Deletion Task should be. (Range: 1-25000)
+      <Optional>Dimension[ResourceLocation]: The Dimension the Deletion should take place. (Default: Senders Dimension (Server => OverWorld))
+    Examples:
+      /pregen start delete radius ExampleDelete SQUARE 0 0 100 (Deletes a 100 Chunk Radius in the Senders Dimension)
+      /pregen start delete radius ExampleSpawn SQUARE ^ ^ 100 minecraft:the_nether(Deletes a 100 Chunk Radius around the spawn in the Nether)
+
+- /pregen start delete expansion
+    Description: Starts a Deletion with a Min and Max Radius
+    Parameters[Type]:
+      Task Name[String]: The unique name of the Task.
+      Shape[Enum]: The Shape of the Deletion. (Values: SQUARE, CIRCLE)
+      Center[Coordinate]: x & z Coordinate of the Center in the Deletion. (Read *3)
+      Min Radius[Number]: The Minimum Radius of the Deletion Task.
+      Max Radius[Number]: The Maximum Radius of the Deletion Task.
+      <Optional>Dimension[ResourceLocation]: The Dimension the Deletion should take place. (Default: Senders Dimension (Server => OverWorld))
+    Examples:
+      /pregen start delete expansion ExpansionExample SQUARE 0 0 100 1000 (Deletes Chunks between 100 to 1000 Radius in the Senders Dimension)
+
+- /pregen start delete trim
+    Description: Starts a Trimming Deletion that removes all Unloaded Chunks that are further away then the Minimum Radius.
+    Parameters[Type]:
+      Task Name[String]: The unique name of the Task.
+      Min Radius[Number]: The Minimum Radius that should be Skipped.
+      <Optional>Dimension[ResourceLocation]: The Dimension the Deletion should take place. (Default: Senders Dimension (Server => OverWorld))
+    Examples:
+      /pregen start delete trim TrimExample 100 minecraft:the_end (Deletes Any Chunk that is further away then 100 Chunks 0 0 in the End)
+
+- /pregen start delete timedtrim
+    Description: Starts a Trimming Deletion that removes all Unloaded Chunks that are further away then the Minimum Radius and existed shorter then the Specified time.
+    Parameters[Type]:
+      Task Name[String]: The unique name of the Task.
+      Min Radius[Number]: The Minimum Radius that should be Skipped.
+      Min Time[MinecraftTime]: The Minimum Time chunks must exist to be skipped
+      <Optional>Dimension[ResourceLocation]: The Dimension the Deletion should take place. (Default: Senders Dimension (Server => OverWorld))
+    Examples: 
+      /pregen start delete timedtrim TimedExample 100 1d (Deletes any Unloaded Chunk that existed less then 1 Minecraft day in the senders Dimension)
+
+- /pregen start gen radius
+    Description: Starts a Pregeneration Task
+    Parameters[Type]:
+      Task Name[String]: The unique name of the Task.
+      Shape[Enum]: The Shape of the Pregeneration. (Values: SQUARE, CIRCLE)
+      Center[Coordinate]: x & z Coordinate of the Center in the Pregeneration. (Read *3)
+      Radius[Number]: The Radius of how large the Pregeneration Task should be. (Range: 1-300)
+      <Optional>Dimension[ResourceLocation]: The Dimension the Pregeneration should take place. (Default: Senders Dimension (Server => OverWorld))
+      <Optional>GenerationType[Enum]: How the Pregeneration should be handled. (Default: FAST_CHECK_GEN, Values: TERRAIN_ONLY, FAST_CHECK_GEN, NORMAL_GEN, POST_GEN, BLOCK_POST, RETROGEN)
+    Examples:
+      /pregen start gen radius GenExample SQUARE 0 0 100 (Generates everything within a 100 Chunk Radius in the Senders Dimension)
+      /pregen start gen radius GenExample SQUARE ~ ~ 25 minecraft:the_nether (Generates everything around the player in a 25 Chunk Radius in the Nether)
+
+- /pregen start gen expansion
+    Description: Starts a Pregeneration 
+    Parameters[Type]:
+      Task Name[String]: The unique name of the Task.
+      Shape[Enum]: The Shape of the Pregeneration. (Values: SQUARE, CIRCLE)
+      Center[Coordinate]: x & z Coordinate of the Center in the Pregeneration. (Read *3)
+      Min Radius[Number]: The Minimum Radius of the Pregeneration Task.
+      Max Radius[Number]: The Maximum Radius of the Pregeneration Task.
+      <Optional>Dimension[ResourceLocation]: The Dimension the Pregeneration should take place. (Default: Senders Dimension (Server => OverWorld))
+      <Optional>GenerationType[Enum]: How the Pregeneration should be handled. (Default: FAST_CHECK_GEN, Values: TERRAIN_ONLY, FAST_CHECK_GEN, NORMAL_GEN, POST_GEN, BLOCK_POST, RETROGEN)
+    Examples:
+      /pregen start gen expansion ExpansionExample SQUARE ^ ^ 100 300 minecraft:overworld (Generates everything from a 100 Chunk Radius to a 300 Chunk Radius around the Overworld Spawn)
+
+- /pregen start gen worldborder
+    Description: Starts a Pregeneration to pregenerate the area inside the Worldborder
+    Parameters[Type]:
+      Task Name[String]: The unique name of the Task.
+      <Optional>Dimension[ResourceLocation]: The Dimension the Pregeneration should take place. (Default: Senders Dimension (Server => OverWorld))
+      <Optional>GenerationType[Enum]: How the Pregeneration should be handled. (Default: FAST_CHECK_GEN, Values: TERRAIN_ONLY, FAST_CHECK_GEN, NORMAL_GEN, POST_GEN, BLOCK_POST, RETROGEN)
+    Examples:
+      /pregen start gen worldborder ExampleBorder (starts a pregeneration pregenerating everything within a worldborder)
+
+- /pregen stop
+    Description: Stops all Active Tasks.
+    Parameters[Type]:
+      <Optional>TaskName[String]: Specific Task that should be stopped instead of all Tasks.
+      <Optional>DeleteTask[Boolean]: If the Stopped Task should be deleted. (Default: false)
+
+- /pregen tasklist gen
+    Description: Shows all Pregeneration Tasks in the Task Storage.
+
+- /pregen tasklist deletion
+    Description: Shows all Deletion Task in the Task Storage.
+
+- /pregen utils dimensin info
+    Description: Describes what Dimension Unloading does. (1.16 Exclusive)
+
+- /pregen utils dimension enable (1.16 Exclusive)
+    Description: Enables a Disabled Dimension
+    Parameters[Type]:
+      dim[ResourceLocation]: The Dimension that should be enabled.
+
+- /pregen utils dimension disable (1.16 Exclusive)
+    Description: Disables a Dimension, disabling means for the game it is that the dimension no longer exists at all. (Until enable command used)
+    Parameters[Type]:
+      dim[ResourceLocation]: The Dimension that should be disabled.
