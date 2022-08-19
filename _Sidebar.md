@@ -1,7 +1,7 @@
 ### [[Home]]
 [[FAQ]]    
-[[Pro Version]]
-[[Pro Version FAQ]]
+[[Pro Version]]     
+[[Pro Version FAQ]]    
 
 ### 1.12 or older
 [Known Issues](https://github.com/TinyModularThings/Chunk-Pregenerator-Issue-Tracker/issues/1)    
