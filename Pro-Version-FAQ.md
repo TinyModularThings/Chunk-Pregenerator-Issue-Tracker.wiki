@@ -8,7 +8,7 @@ Time to the list of the most questions I have read so far.
 
 ## Why have you done that? All mods have to be free     
 **Short Answer**: Because I didn't want to give up the mod.   
-**Long Answer**: This is a [death by 1000 cuts](https://en.wikipedia.org/wiki/Creeping_normality) issue to me.    
+**Long Answer**: This is a [death by 1000 cuts](https://www.usingenglish.com/reference/idioms/death+of+a+thousand+cuts.html) issue to me.    
 - By the Classification that the mod isn't essential and doesn't belong into modpacks,    
 - By the view that your work that ate thousands of hours is not more worth then a 5-10 minute copy of the idea,    
 - The expectation that the mod is updated on day 1 when the new game version comes out,    
