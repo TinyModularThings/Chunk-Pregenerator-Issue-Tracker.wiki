@@ -61,10 +61,7 @@ So yeah. I doubt the Eula is broken, to break something you need to enforce it t
 ## Why not move open source?    
 **Answer**: There is a couple reasons.     
 - Ownership, Its my work, I own it.    
-- Thievery, I have been burned multiple times where projects/ideas were stolen...   
-   - IC2Classic when i was in 1.7.10, someone i will not name to protect them, attempted to release their own decompiled fork without permission and were praised for it. 
-   - UE had ideas stolen right under our nose because we had them open source for a week or two before release multiple times)    
-   
+- Thievery, I have been burned multiple times where projects/ideas were stolen... Both open and closed source. Also that wouldn't solve the issue.   
    So yeah I am not open sourcing a project I really care about.    
 - No support: There are a lot of other Open Source Pregenerators out there ([Chunky](https://github.com/pop4959/Chunky/pulls?q=is%3Apr+is%3Aclosed), [Fabric Chunk Pregenerator](https://github.com/SuperCoder7979/fabric-chunkpregenerator/pulls)). And the help people have gotten is rather limiting compare to what people want...    
 So yeah no thank you.
@@ -130,7 +127,7 @@ and a few more things.
 </details>
 
 ## Will there be no more free features in the future?    
-**Answer**: The free version will get new features, but it will be a case by case basis if it comes or not.     
+**Answer**: The free version will get new features, but it will be a case by case basis if they will be free or not.    
 Rule of thumb: If it is a minor feature then it will be free and if it is a major then it depends.    
 
 ## What will happen if you finally leave?    
