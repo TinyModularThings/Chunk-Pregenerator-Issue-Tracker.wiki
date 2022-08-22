@@ -1,5 +1,6 @@
 ### [[Home]]
 [[FAQ]]    
+[[Feature List]]
 [[Pro Version]]     
 [[Pro Version FAQ]]
 
