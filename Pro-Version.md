@@ -1,6 +1,6 @@
 Chunk Pregenerator has some features that can be accessed when you support the mod.   
 
-Here you can unlock the Pro features: [Link](https://www.patreon.com/Speiger)    
+Here you can unlock the Pro features: [Link](https://www.patreon.com/posts/pregen-unlock-71000269)    
 
 Now to the list of Features that you unlock:    
 
