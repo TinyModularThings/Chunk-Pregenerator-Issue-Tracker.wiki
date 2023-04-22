@@ -9,15 +9,17 @@ A few things right out of the gate:
   Simply diving everything by 16 turns a Block Radius to a Chunk Radius.     
 
 <details>
-<summary>Essential Commands</summary>
+<summary>$\color{link}{\underline{\text{Essential Commands}}}$</summary>
 <p>
 
+---  
 These Commands are your basic controls you might always need.
 
 <details>
-<summary>Stop</summary>
+<summary>$\color{link}{\underline{\text{Stop}}}$</summary>
 <p>
 
+---   
 The stop command stops all the active tasks that are running.    
 If you want to stop a specific task then the Task Id can be provided too.
 
@@ -28,13 +30,15 @@ Examples:
 | /pregen stop [TaskId] | Stops a Specific Task |
 | /pregen stop [TaskId] [true/false] | Stops and deletes a Specific Task |
 
+---
 </p>
 </details>
 
 <details>
-<summary>Clear</summary>
+<summary>$\color{link}{\underline{\text{Clear}}}$</summary>
 <p>
 
+--- 
 The Clear Command is for deleting specific tasks if you don't want them to continue.    
 If the task you want to delete is actively running then it will be stopped too.
 
@@ -44,13 +48,15 @@ Examples:
 | /pregen clear | Deletes all Tasks |
 | /pregen clear [TaskId] | Deletes a Specific Task |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Continue</summary>
+<summary>$\color{link}{\underline{\text{Continue}}}$</summary>
 <p>
 
+--- 
 If you have stopped a Task but want to continue it or want to continue on a specific task instead of processing it in the insertion order.    
 The Continue Command is your best friend!    
 
@@ -60,13 +66,15 @@ Examples:
 | /pregen continue | Continues the first task in the queue |
 | /pregen continue [TaskId] | Continues the selected task |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Pause</summary>
+<summary>$\color{link}{\underline{\text{Pause}}}$</summary>
 <p>
 
+--- 
 This Command pauses a task.    
 This doesn't mean it will instantly stop doing what it has been doing.    
 It will finish the current batch it has started and then not continue on the next batch.   
@@ -77,13 +85,15 @@ Examples:
 | /pregen pause | Pauses all tasks |
 | /pregen pause [TaskId] | Pauses a specific Task |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Resume</summary>
+<summary>$\color{link}{\underline{\text{Resume}}}$</summary>
 <p>
 
+--- 
 The Resume task continues a Paused Task.    
 Note this can not continue stopped Tasks.    
 Only Paused tasks are valid Targets.    
@@ -94,13 +104,15 @@ Examples:
 | /pregen resume | Resumes all tasks |
 | /pregen resume [TaskId] | Resumes a specific Task |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>TaskList</summary>
+<summary>$\color{link}{\underline{\text{TaskList}}}$</summary>
 <p>
 
+--- 
 The Task List Command shows you the Tasks that are pending to be processed.   
 On top of that it allows to delete tasks if wanted.   
 
@@ -110,23 +122,27 @@ Examples:
 | /pregen tasklist gen | Shows the TaskList of Generation Tasks |
 | /pregen tasklist deletion | Shows the TaskList of Deletion Tasks |
 
+--- 
 </p>
 </details>
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Generation Commands</summary>
+<summary>$\color{link}{\underline{\text{Generation Commands}}}$</summary>
 <p>
 
+--- 
 This is the Generation commands Section.   
 This Section provides you will all the info you need to generate your world effectively!
 
 <details>
-<summary>Generation Types</summary>
+<summary>$\color{link}{\underline{\text{Generation Types}}}$</summary>
 <p>
 
+--- 
 Chunk Pregenerator provides a bunch of Generation Types.   
 These provide specific utilties that may or may not be needed.    
 Valid Values:
@@ -139,26 +155,28 @@ Valid Values:
 | Terrain Only Mode | BLOCK_POST | Only Generates the Terrain and then finishes the Chunk so it is saved as fully generated chunk.<br>**Chunk Pregen can't post gen these chunks either!** |
 | Retrogen | RETROGEN | Turns the Pregen task into a Retrogen task where Selected Generators are applied on to the chunks.<br>Doesn't generate new chunks.<br>Check out the Retrogen Section which is under the Utility Commands! |
 
+--- 
 </p>
 </details>
 
 
 <details>
-<summary>Radius</summary>
+<summary>$\color{link}{\underline{\text{Radius}}}$</summary>
 <p>
 
+--- 
 The Radius command is your most basic Pregeneration command.    
 You define a center and a radius and it generates everything from the inside out.    
 
 Command Structure:    
 ```
-/pregen start gen radius TaskId Shape CenterX CenterY Radius Dimension GenerationType
+/pregen start gen radius TaskId Shape CenterX CenterZ Radius Dimension GenerationType
 ```
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
 | TaskId | Yes | Any Name | | The Identifier of the Task |
 | Shape | Yes | SQUARE/CIRCLE | | The Shape of the Generation |
-| CenterX / CenterY | Yes | Any Number <br>(in Chunks) | | The Center Position of the Pregeneration. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
+| CenterX / CenterZ | Yes | Any Number <br>(in Chunks) | | The Center Position of the Pregeneration. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
 | Radius | Yes | Any Number <br>(in Chunks) | | How big the Pregeneration should be |
 | Dimension | No | Any Valid DimensionId | The Dimension you are in.<br> Server Console defaults to overworld. | Decides which dimension the pregeneration should be in |
 | Generation Type | No | Any Valid Type | FAST_CHECK_GEN | Please check out the Generation type Section |
@@ -172,26 +190,28 @@ Examples:
 | /pregen start gen radius GenExample SQUARE ~ ~ 100 | Starts a 100 Radius Square Pregeneration task around you. <br>In the Dimension you are in with the TaskId "GenExample" |
 | /pregen start gen radius GenExample SQUARE ^ ^ 100 | Starts a 100 Radius Square Pregeneration task around you. <br>In the Dimension you are in with the TaskId "GenExample" <br>**Requires Adv Arguments enabled in the config** |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Expansion</summary>
+<summary>$\color{link}{\underline{\text{Expansion}}}$</summary>
 <p>
 
+--- 
 The Expansion command is when you already have pregenerated your world but want to expand said world without redoing existing work.    
 While that is a non issue due to how chunk pregen works.   
 It still has it's uses when you want to exclude a minimum area.
 
 Command Structure:    
 ```
-/pregen start gen expansion TaskId Shape CenterX CenterY MinRadius MaxRadius Dimension GenerationType
+/pregen start gen expansion TaskId Shape CenterX CenterZ MinRadius MaxRadius Dimension GenerationType
 ```
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
 | TaskId | Yes | Any Name | | The Identifier of the Task |
 | Shape | Yes | SQUARE/CIRCLE | | The Shape of the Generation |
-| CenterX / CenterY | Yes | Any Number <br>(in Chunks) | | The Center Position of the Pregeneration. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
+| CenterX / CenterZ | Yes | Any Number <br>(in Chunks) | | The Center Position of the Pregeneration. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
 | MinRadius | Yes | Any Number <br>(in Chunks) | | The Minimum Radius the Pregeneration should start |
 | MaxRadius | Yes | Any Number <br>(in Chunks) | | The Maximum Radius the Pregeneration should stop |
 | Dimension | No | Any Valid DimensionId | The Dimension you are in.<br> Server Console defaults to overworld. | Decides which dimension the pregeneration should be in |
@@ -203,13 +223,15 @@ Examples:
 | /pregen start gen expansion GenExample SQUARE 0 0 100 300 | Starts a Square Expansion task from 100 to 300 chunk Radius. <br>In the Dimension you are in with the TaskId "GenExample" |
 | /pregen start gen expansion GenExample SQUARE ~ ~ 100 300 minecraft:the_nether | Starts a Square Expansion task around you from 100 to 300 chunk Radius. <br>In the Nether with the TaskId "GenExample" |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>WorldBorder</summary>
+<summary>$\color{link}{\underline{\text{WorldBorder}}}$</summary>
 <p>
 
+--- 
 The WorldBorder command is a simplification Command.    
 It will simply create a task that generates within the Confines of the Worldborder.
 Simplifying the entire process.
@@ -217,7 +239,7 @@ Simplifying the entire process.
 
 Command Structure:    
 ```
-/pregen start gen expansion TaskId Shape CenterX CenterY MinRadius MaxRadius Dimension GenerationType
+/pregen start gen expansion TaskId Shape CenterX CenterZ MinRadius MaxRadius Dimension GenerationType
 ```
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
@@ -230,13 +252,15 @@ Examples:
 |---------|--------|
 | /pregen start gen worldborder GenExample | Starts a Pregen Task of the size of the Worldborder. <br>In the dimension you are in with the TaskId "GenExample" |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Benchmark</summary>
+<summary>$\color{link}{\underline{\text{Benchmark}}}$</summary>
 <p>
 
+--- 
 The Benchmark commands are there to allow you to test performance of the worldgen mods.    
 **NOTE: THIS IS NOT FOR THE AVERAGE USER! THIS IS MOSTLY FOR PACKDEVS OR HARDWARE TESTERS**
 
@@ -262,16 +286,19 @@ There is ofcourse a few other commands so lets list them here too with a benchma
 | /pregen start benchmark info | Provides information about how benchmarks work and how the results are processed |
 | /pregen start benchmark submit-cache | Sends the Result Cache of all benchmarks done to the Analytics Server |
 
+--- 
 </p>
 </details>
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Deletion Commands</summary>
+<summary>$\color{link}{\underline{\text{Deletion Commands}}}$</summary>
 <p>
 
+--- 
 Sometimes you have generated to much or need to prune chunks that are only temporary.    
 Or you want to straight up get rid of terrain.   
 Usually you use Third Party Tools like MCEdit or others to achieve that.    
@@ -281,21 +308,22 @@ And it will not delete Loaded Chunks.
 
 
 <details>
-<summary>Radius</summary>
+<summary>$\color{link}{\underline{\text{Radius}}}$</summary>
 <p>
 
+--- 
 The Radius Deletion Command is your most basic Task out there.   
 It will delete everything up to the defined radius.    
 
 Command Strucutre:
 ```
-/pregen start delete radius TaskId Shape CenterX CenterY Radius Dimension
+/pregen start delete radius TaskId Shape CenterX CenterZ Radius Dimension
 ```
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
 | TaskId | Yes | Any Name | | The Identifier of the Task |
 | Shape | Yes | SQUARE/CIRCLE | | The Shape of the Generation |
-| CenterX / CenterY | Yes | Any Number <br>(in Chunks) | | The Center Position of the Deletion. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
+| CenterX / CenterZ | Yes | Any Number <br>(in Chunks) | | The Center Position of the Deletion. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
 | Radius | Yes | Any Number <br>(in Chunks) | | How big the Deletion Task should be |
 | Dimension | No | Any Valid DimensionId | The Dimension you are in.<br> Server Console defaults to overworld. | Decides which dimension the Delection Task should be in |
 
@@ -308,25 +336,27 @@ Examples:
 | /pregen start delete radius DeletionExample SQUARE ^ ^ 100 | Starts a 100 Radius Square Deletion task around you. <br>In the Dimension you are in with the TaskId "DeletionExample" <br>**Requires Adv Arguments enabled in the config** |
 
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Expansion</summary>
+<summary>$\color{link}{\underline{\text{Expansion}}}$</summary>
 <p>
 
+--- 
 The Expansion Command is your first way to deal with Temporary chunks you want to prune over time.   
 It provides a Minimum save Radius and a Maximum Radius it will go.   
 
 Command Strucutre:
 ```
-/pregen start delete expansion TaskId Shape CenterX CenterY MinRadius MaxRadius Dimension
+/pregen start delete expansion TaskId Shape CenterX CenterZ MinRadius MaxRadius Dimension
 ```
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
 | TaskId | Yes | Any Name | | The Identifier of the Task |
 | Shape | Yes | SQUARE/CIRCLE | | The Shape of the Generation |
-| CenterX / CenterY | Yes | Any Number <br>(in Chunks) | | The Center Position of the Deletion. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
+| CenterX / CenterZ | Yes | Any Number <br>(in Chunks) | | The Center Position of the Deletion. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
 | MinRadius | Yes | Any Number <br>(in Chunks) | | At which Radius the Deletion should begin |
 | MaxRadius | Yes | Any Number <br>(in Chunks) | | At which Radius the Deletion should stop |
 | Dimension | No | Any Valid DimensionId | The Dimension you are in.<br> Server Console defaults to overworld. | Decides which dimension the Delection Task should be in |
@@ -337,13 +367,15 @@ Examples:
 | /pregen start delete expansion DeletionExample SQUARE 0 0 100 300 | Starts a Deletion Task that deletes everything between a 100 to 300 chunk Radius. <br>In the Dimension you are in with the TaskId "DeletionExample" |
 | /pregen start delete expansion DeletionExample SQUARE ~ ~ 100 300 minecraft:the_nether | Starts a Deletion Task around you that deletes everything between a 100 to 300 chunk Radius. <br>In the Nether with the TaskId "DeletionExample" |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Trim</summary>
+<summary>$\color{link}{\underline{\text{Trim}}}$</summary>
 <p>
 
+--- 
 The Trim Command is your Inverse Radius command that allows deletion a bit more controlled!    
 Instead of Deleting Inside out it deletes Outside in.    
 Where you provide a Minimum Safe radius instead of a Maximum Deletion Radius.
@@ -355,21 +387,24 @@ Command Structure:
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
 | TaskId | Yes | Any Name | | The Identifier of the Task | Arguments enabled also Spawn location (^) |
+| CenterX / CenterZ | Yes | Any Number <br>(in Chunks) | | The Center Position of the Trim. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
 | MinRadius | Yes | Any Number <br>(in Chunks) | | How big the Safe area should be |
 | Dimension | No | Any Valid DimensionId | The Dimension you are in.<br> Server Console defaults to overworld. | Decides which dimension the Delection Task should be in |
 
 Examples:
 | Command | Action |
 |---------|--------|
-| /pregen start delete trim DeletionExample 100 minecraft:the_end | Deletes any chunk Further out then 100 chunks from the center of the world.<br>In the End Dimension with the TaskId "DeletionExample" |
+| /pregen start delete trim DeletionExample 0 0 100 minecraft:the_end | Deletes any chunk Further out then 100 chunks from the center of the world.<br>In the End Dimension with the TaskId "DeletionExample" |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Timed Trim</summary>
+<summary>$\color{link}{\underline{\text{Timed Trim}}}$</summary>
 <p>
 
+--- 
 The Timed Trim task is a much more advanced Deletion Task.    
 It can read how long a Chunk has been Occupied by a player and uses that information to filter chunks that have been not occupied long enough.    
 
@@ -380,6 +415,7 @@ Command Structure:
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
 | TaskId | Yes | Any Name | | The Identifier of the Task | Arguments enabled also Spawn location (^) |
+| CenterX / CenterZ | Yes | Any Number <br>(in Chunks) | | The Center Position of the TimedTrim. <br>Supports Relative values to (~). <br> if Advanced Arguments enabled also Spawn location (^) |
 | MinRadius | Yes | Any Number <br>(in Chunks) | | How big the Safe area should be |
 | MinTime | Yes | Any Number <br>(Minecraft Time) | | Decides how long a Chunk has to be occupied.<br> Otherwise it will get deleted. |
 | Dimension | No | Any Valid DimensionId | The Dimension you are in.<br> Server Console defaults to overworld. | Decides which dimension the Delection Task should be in |
@@ -388,25 +424,29 @@ Examples:
 Examples:
 | Command | Action |
 |---------|--------|
-| /pregen start delete trim DeletionExample 100 1d minecraft:the_end | Deletes any Chunk that is further out then 100 chunks from the center<br>and was not loaded longer then 1 minecraft day by a player.<br>In the End with the TaskId "DeletionExample" |
+| /pregen start delete trim DeletionExample 0 0 100 1d minecraft:the_end | Deletes any Chunk that is further out then 100 chunks from the center<br>and was not loaded longer then 1 minecraft day by a player.<br>In the End with the TaskId "DeletionExample" |
 
 
+--- 
 </p>
 </details>
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Utility Commands</summary>
+<summary>$\color{link}{\underline{\text{Utility Commands}}}$</summary>
 <p>
 
+--- 
 This section is the Utilities Section where all the Helpful commands can be that you might need.    
 
 <details>
-<summary>Info Commands</summary>
+<summary>$\color{link}{\underline{\text{Info Commands}}}$</summary>
 <p>
 
+--- 
 Chunk Pregenerator is a Information heavy Mod.   
 During Pregeneration it can spam your chat with a lot.   
 But it has a special UI that might not require you to have such a chat spam.   
@@ -426,14 +466,15 @@ Well the following commands make this also quite possible!
 | /pregen info autolisten disable | Makes you automatically ignore all tasks started, including yours | 
 | /pregen info autolisten reset | Sets you back to the default, only automatically listening to tasks you started |
 
-
+--- 
 </p>
 </details>
 
 <details>
-<summary>Dimension Commands (1.16+)</summary>
+<summary>$\color{link}{\underline{\text{Dimension Commands (1.16+)}}}$</summary>
 <p>
 
+--- 
 Since 1.16 minecraft enforces that all dimensions have to be loaded all the time.   
 Chunk Pregenerator provides a implementation that you can turn of unused dimensions so they won't take up extra performance!    
 **Note: You can't go into these dimensions when they are disabled!!!**    
@@ -445,13 +486,15 @@ Here is the list of commands:
 | /pregen utils dimension disable dimensionId | Disables the Selected dimension |
 | /pregen utils dimension info | Describes what the feature does |
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Profiler Commands (Requires Expansion)</summary>
+<summary>$\color{link}{\underline{\text{Profiler Commands (Requires Expansion)}}}$</summary>
 <p>
 
+--- 
 Chunk Pregenerator also adds a few Profiling Tools.    
 Which require the expansion to be used.    
 
@@ -468,13 +511,15 @@ The Profiling UI provides you with live stats such as:
 - In general how the server is doing
 Note that the UI is not free to use. It requires to be a supporter!    
 
+--- 
 </p>
 </details>
 
 <details>
-<summary>Retrogen Commands</summary>
+<summary>$\color{link}{\underline{\text{Retrogen Commands}}}$</summary>
 <p>
 
+--- 
 Chunk Pregenerator also comes with a Retrogenerator included.   
 Instead of Having Players run around to cause retrogeneration.    
 The Pregenerator just loads every single chunk and retrogenerates everything for you.   
@@ -493,8 +538,10 @@ Examples:
 | /pregen retrogen add minecraft:basalt_pillar | Adds Birch Trees to the Active Retrogen Lists |
 | /pregen retrogen remove minecraft:basalt_pillar | Removes Birch Trees from the Active Retrogen Lists |
 
+--- 
 </p>
 </details>
 
+--- 
 </p>
 </details>
