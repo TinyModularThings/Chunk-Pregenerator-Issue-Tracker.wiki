@@ -239,7 +239,7 @@ Simplifying the entire process.
 
 Command Structure:    
 ```
-/pregen start gen expansion TaskId Shape CenterX CenterZ MinRadius MaxRadius Dimension GenerationType
+/pregen start gen worldborder TaskId Dimension GenerationType
 ```
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
