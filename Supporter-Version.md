@@ -1,6 +1,6 @@
 Chunk Pregenerator has some features that can be accessed when you support the mod.   
 
-Here you can unlock the Pro features: [Link](https://www.patreon.com/posts/pregen-unlock-71000269)    
+Here you can unlock the Supporter features: [Link](https://www.patreon.com/posts/pregen-unlock-71000269)    
 
 Now to the list of Features that you unlock:    
 
@@ -12,14 +12,14 @@ Making it trivial to find the Ideal seed for your playthrough.
  
 
 ## A Pregen Hud Preview:
-The Pregenerator has a hud, with the pro version this will also include a preview.    
+The Pregenerator has a hud, with the Supporter version this will also include a preview.    
 Said Preview will show you exactly which chunks are being generated.    
 ![Image](https://imgur.com/esFpt5r.png)
 
 
 ## Expanded Pregen Ranges:
 In the Free version your maximum Pregeneration range at once is 500 chunk radius (16k x 16k map).    
-With the Pro version you can generate up to 25k chunk Radius (800k x 800k map).    
+With the Supporter version you can generate up to 25k chunk Radius (800k x 800k map).    
 Which will take up to a literal year to finish.    
 
 
