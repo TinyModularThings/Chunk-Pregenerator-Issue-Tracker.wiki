@@ -1,7 +1,7 @@
 ### [[Home]]
 [[FAQ]]    
 [[Feature List]]    
-[[Pro Version]]     
+[[Supporter Version]]     
 [[Pro Version FAQ]]
 
 ### 1.12 or older
