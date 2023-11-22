@@ -410,7 +410,7 @@ It can read how long a Chunk has been Occupied by a player and uses that informa
 
 Command Structure:
 ```
-/pregen start delete trim TaskId MinRadius MinTime Dimension
+/pregen start delete timedtrim TaskId MinRadius MinTime Dimension
 ```
 | Argument | Required | Valid Value | Default | Information |
 |----------|----------|-------------|---------|-------------|
@@ -424,7 +424,7 @@ Examples:
 Examples:
 | Command | Action |
 |---------|--------|
-| /pregen start delete trim DeletionExample 0 0 100 1d minecraft:the_end | Deletes any Chunk that is further out then 100 chunks from the center<br>and was not loaded longer then 1 minecraft day by a player.<br>In the End with the TaskId "DeletionExample" |
+| /pregen start delete timedtrim DeletionExample 0 0 100 1d minecraft:the_end | Deletes any Chunk that is further out then 100 chunks from the center<br>and was not loaded longer then 1 minecraft day by a player.<br>In the End with the TaskId "DeletionExample" |
 
 
 --- 
