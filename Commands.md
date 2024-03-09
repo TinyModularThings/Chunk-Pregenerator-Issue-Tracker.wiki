@@ -1,4 +1,4 @@
-This page is the documentation for Minecraft 1.14 or newer.    
+This page is the documentation for all the commands.    
 
 Providing you with all the command documentation with examples.    
 A few things right out of the gate:     
