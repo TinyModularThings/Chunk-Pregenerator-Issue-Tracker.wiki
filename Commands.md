@@ -516,6 +516,85 @@ Note that the UI is not free to use. It requires to be a supporter!
 </details>
 
 <details>
+<summary>$\color{link}{\underline{\text{Performance Commands (1.12.2 or Older)}}}$</summary>
+<p>
+---
+The Performance commands are there so you can control how much performance the mod uses on worldgeneration vs gameplay.
+
+| Command | Action | Default |
+|---------|--------|------- |
+| /pregen utils priorty PREGENERATOR<br>/pregen utils priorty GAME | Toggles the CPU priority of the pregenerator.<br>PREGNERATOR: The pregenerator gets priority.<br>GAME: The Game Gets the Priority | GAME
+| /pregen utils timePerTick 250 | Sets the maximum time in Milliseconds of how long the pregenerator should work on chunk generation per tick<br>Above 50 will lag the game. Above 250 will crash servers | 40 |
+
+---
+</p>
+</details>
+
+<details>
+<summary>$\color{link}{\underline{\text{Structure Commands (1.12.2 or Older)}}}$</summary>
+<p>
+---
+
+Structure Commands allow you control over Structure listing/removal/prevention of generating.
+
+<details>
+<summary>$\color{link}{\underline{\text{List}}}$</summary>
+<p>
+---
+
+Lists all the Structures in the world
+
+Command Structure:   
+```
+/pregen structure list Dimension StructureType
+```
+
+| Argument | Required | Valid Value | Default | Information |
+|----------|----------|-------------|---------|-------------|
+| Dimension | No | Any Valid DimensionId | The Dimension you are in.<br> Server Console defaults to overworld. | Defines which dimension the structures information should be pulled from |
+| StructureType | No | Any Valid StructureId<br>or "All" | "All" | Defines the Type Of Structure that should be listed |
+
+Examples:
+| Command | Action |
+|---------|--------|
+| /pregen structure list 0 Mineshaft | Lists all the structures in the overworld of the type "Mineshaft" |
+
+---
+</p>
+</details>
+
+<details>
+<summary>$\color{link}{\underline{\text{List}}}$</summary>
+<p>
+---
+
+Command Structure:   
+```
+/pregen structure delete Dimension StructureType StructurePosition RemoveFromWorld
+```
+| Argument | Required | Valid Value | Default | Information |
+|----------|----------|-------------|---------|-------------|
+| Dimension | Yes | Any Valid DimensionId | | The Dimension the structure should be deleted in. |
+| StructureType | Yes | Any Valid StructureId<br>or "All" | | Defines which type of structure should be deleted |
+| StructurePosition | Yes | X & Z Coordinates | | Defines the location of the Structure |
+| RemoveFromWorld | No | True/False | false | Defines if the structure should be deleted from the world<br>Or if just the reference should be deleted |
+
+Examples:
+| Command | Action |
+|---------|--------|
+| /pregen structure delete 0 Mineshaft 78 80 true | Deletes a Village in the Overworld at location 78 80 and deletes it from the world. |
+
+---
+</p>
+</details>
+
+TODO finish me!
+
+---
+</p>
+</details>
+
+<details>
 <summary>$\color{link}{\underline{\text{Retrogen Commands}}}$</summary>
 <p>
 
