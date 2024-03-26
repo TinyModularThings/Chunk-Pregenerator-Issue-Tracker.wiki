@@ -564,7 +564,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{List}}}$</summary>
+<summary>$\color{link}{\underline{\text{Delete}}}$</summary>
 <p>
 ---
 
