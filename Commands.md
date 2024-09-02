@@ -35,7 +35,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Clear}}}$</summary>
+<summary>${\underline{\text{Clear}}}$</summary>
 <p>
 
 --- 
@@ -53,7 +53,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Continue}}}$</summary>
+<summary>${\underline{\text{Continue}}}$</summary>
 <p>
 
 --- 
@@ -71,7 +71,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Pause}}}$</summary>
+<summary>${\underline{\text{Pause}}}$</summary>
 <p>
 
 --- 
@@ -90,7 +90,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Resume}}}$</summary>
+<summary>${\underline{\text{Resume}}}$</summary>
 <p>
 
 --- 
@@ -109,7 +109,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{TaskList}}}$</summary>
+<summary>$\{\underline{\text{TaskList}}}$</summary>
 <p>
 
 --- 
@@ -131,7 +131,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Generation Commands}}}$</summary>
+<summary>${\underline{\text{Generation Commands}}}$</summary>
 <p>
 
 --- 
@@ -139,7 +139,7 @@ This is the Generation commands Section.
 This Section provides you will all the info you need to generate your world effectively!
 
 <details>
-<summary>$\color{link}{\underline{\text{Generation Types}}}$</summary>
+<summary>${\underline{\text{Generation Types}}}$</summary>
 <p>
 
 --- 
@@ -161,7 +161,7 @@ Valid Values:
 
 
 <details>
-<summary>$\color{link}{\underline{\text{Radius}}}$</summary>
+<summary>${\underline{\text{Radius}}}$</summary>
 <p>
 
 --- 
@@ -195,7 +195,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Expansion}}}$</summary>
+<summary>${\underline{\text{Expansion}}}$</summary>
 <p>
 
 --- 
@@ -228,7 +228,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{WorldBorder}}}$</summary>
+<summary>${\underline{\text{WorldBorder}}}$</summary>
 <p>
 
 --- 
@@ -257,7 +257,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Benchmark}}}$</summary>
+<summary>${\underline{\text{Benchmark}}}$</summary>
 <p>
 
 --- 
@@ -295,7 +295,7 @@ There is ofcourse a few other commands so lets list them here too with a benchma
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Deletion Commands}}}$</summary>
+<summary>${\underline{\text{Deletion Commands}}}$</summary>
 <p>
 
 --- 
@@ -308,7 +308,7 @@ And it will not delete Loaded Chunks.
 
 
 <details>
-<summary>$\color{link}{\underline{\text{Radius}}}$</summary>
+<summary>${\underline{\text{Radius}}}$</summary>
 <p>
 
 --- 
@@ -341,7 +341,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Expansion}}}$</summary>
+<summary>${\underline{\text{Expansion}}}$</summary>
 <p>
 
 --- 
@@ -372,7 +372,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Trim}}}$</summary>
+<summary>${\underline{\text{Trim}}}$</summary>
 <p>
 
 --- 
@@ -401,7 +401,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Timed Trim}}}$</summary>
+<summary>${\underline{\text{Timed Trim}}}$</summary>
 <p>
 
 --- 
@@ -436,14 +436,14 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Utility Commands}}}$</summary>
+<summary>${\underline{\text{Utility Commands}}}$</summary>
 <p>
 
 --- 
 This section is the Utilities Section where all the Helpful commands can be that you might need.    
 
 <details>
-<summary>$\color{link}{\underline{\text{Info Commands}}}$</summary>
+<summary>${\underline{\text{Info Commands}}}$</summary>
 <p>
 
 --- 
@@ -471,7 +471,7 @@ Well the following commands make this also quite possible!
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Dimension Commands (1.16+)}}}$</summary>
+<summary>${\underline{\text{Dimension Commands (1.16+)}}}$</summary>
 <p>
 
 --- 
@@ -491,7 +491,7 @@ Here is the list of commands:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Profiler Commands (Requires Expansion)}}}$</summary>
+<summary>${\underline{\text{Profiler Commands (Requires Expansion)}}}$</summary>
 <p>
 
 --- 
@@ -516,7 +516,7 @@ Note that the UI is not free to use. It requires to be a supporter!
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Performance Commands (1.12.2 or Older)}}}$</summary>
+<summary>${\underline{\text{Performance Commands (1.12.2 or Older)}}}$</summary>
 <p>
 ---
 The Performance commands are there so you can control how much performance the mod uses on worldgeneration vs gameplay.
@@ -531,14 +531,14 @@ The Performance commands are there so you can control how much performance the m
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Structure Commands (1.12.2 or Older)}}}$</summary>
+<summary>${\underline{\text{Structure Commands (1.12.2 or Older)}}}$</summary>
 <p>
 ---
 
 Structure Commands allow you control over Structure listing/removal/prevention of generating.
 
 <details>
-<summary>$\color{link}{\underline{\text{List}}}$</summary>
+<summary>${\underline{\text{List}}}$</summary>
 <p>
 ---
 
@@ -564,7 +564,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Delete}}}$</summary>
+<summary>${\underline{\text{Delete}}}$</summary>
 <p>
 ---
 
@@ -595,7 +595,7 @@ TODO finish me!
 </details>
 
 <details>
-<summary>$\color{link}{\underline{\text{Retrogen Commands}}}$</summary>
+<summary>${\underline{\text{Retrogen Commands}}}$</summary>
 <p>
 
 --- 
