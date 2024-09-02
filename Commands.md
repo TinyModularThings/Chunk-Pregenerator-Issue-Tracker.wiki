@@ -9,7 +9,7 @@ A few things right out of the gate:
   Simply diving everything by 16 turns a Block Radius to a Chunk Radius.     
 
 <details>
-<summary>$\color{link}{\underline{\text{Essential Commands}}}$</summary>
+<summary>${\underline{\text{Essential Commands}}}$</summary>
 <p>
 
 ---  
