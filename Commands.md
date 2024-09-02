@@ -109,7 +109,7 @@ Examples:
 </details>
 
 <details>
-<summary>$\{\underline{\text{TaskList}}}$</summary>
+<summary>${\underline{\text{TaskList}}}$</summary>
 <p>
 
 --- 
