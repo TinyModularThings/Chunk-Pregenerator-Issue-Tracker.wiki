@@ -188,7 +188,7 @@ Examples:
 | /pregen start gen radius GenExample CIRCLE 0 0 250 minecraft:the_nether | Starts a 250 Radius Circle Pregeneration task. <br>In the Nether with the TaskId "GenExample" |
 | /pregen start gen radius GenExample SQUARE 0 0 100 minecraft:overworld RETROGEN | Starts a 100 Radius Square Retrogeneration task. <br>In the Overworld with the TaskId "GenExample" |
 | /pregen start gen radius GenExample SQUARE ~ ~ 100 | Starts a 100 Radius Square Pregeneration task around you. <br>In the Dimension you are in with the TaskId "GenExample" |
-| /pregen start gen radius GenExample SQUARE ^ ^ 100 | Starts a 100 Radius Square Pregeneration task around you. <br>In the Dimension you are in with the TaskId "GenExample" <br>**Requires Adv Arguments enabled in the config** |
+| /pregen start gen radius GenExample SQUARE ^ ^ 100 | Starts a 100 Radius Square Pregeneration task around spawn. <br>In the Dimension you are in with the TaskId "GenExample" <br>**Requires Adv Arguments enabled in the config** |
 
 --- 
 </p>
